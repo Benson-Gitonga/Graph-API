@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Duck Catching Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <h1>Duck Catching Game</h1>
+    <div id="scoreboard">
+      <span>Score: <strong id="score">0</strong></span>
+      <span>Time: <strong id="timer">30</strong>s</span>
+      <span>Lives: <strong id="lives">3</strong></span>
+    </div>
+    <canvas id="gameCanvas" width="600" height="400"></canvas>
+    <div id="overlay" class="hidden">
+      <div id="overlay-box">
+        <h2 id="overlay-title">Ready?</h2>
+        <p id="overlay-msg">Use the arrow keys or WASD to move. Try to catch as many ducks as you can before time runs out.</p>
+        <button id="overlay-btn">Start Game</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load pipeline stages in order -->
+  <script src="geometry.js"></script>
+  <script src="renderer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
